@@ -1,0 +1,16 @@
+{
+  "name": "Blufa Group",
+  "short_name": "Blufa Group",
+  "description": "Blufa Group — Innover. Développer. Connecter.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0068FF",
+  "icons": [
+    {
+      "src": "/assets/mark-blue.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

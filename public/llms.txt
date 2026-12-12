@@ -1,0 +1,35 @@
+# Blufa Group
+
+> Blufa Group SARLU est une société guinéenne basée à Coyah, fondée par un ingénieur
+> informaticien. Son activité est le numérique : développement logiciel, ERP, infrastructures,
+> conseil en transformation digitale et formation professionnelle. Devise : « Innover.
+> Développer. Connecter. »
+
+Blufa Group sert les administrations et institutions publiques, les entreprises privées et PME,
+les investisseurs/partenaires, et les particuliers souhaitant se former au numérique à Coyah.
+Le groupe prévoit à terme de nouveaux pôles d'activité (agriculture, élevage,
+agro-transformation, énergie), non encore lancés.
+
+## Pages
+
+- [Accueil](https://www.blufagroup.com/) : présentation générale et actualité du groupe.
+- [Le Groupe](https://www.blufagroup.com/groupe) : mission, vision, direction, informations légales (BLUFA GROUP SARLU).
+- [Expertises](https://www.blufagroup.com/expertises) : ingénierie logicielle, conseil digital, cloud/réseaux, équipements, marchés publics.
+- [Projets](https://www.blufagroup.com/projets) : références clients (secteur public et privé).
+- [Formations](https://www.blufagroup.com/formations) : calendrier des sessions à Coyah, inscription en ligne.
+- [Actualités](https://www.blufagroup.com/actualites) : annonces et vie du groupe.
+- [Blog tech (Blufa Lab)](https://www.blufagroup.com/blog) : articles techniques (Java, Node.js, architecture logicielle, design patterns) avec exemples de code.
+- [Carrières](https://www.blufagroup.com/carrieres) : candidatures spontanées.
+- [Contact](https://www.blufagroup.com/contact) : devis, appels d'offres, partenariats.
+
+## Contact
+
+- Siège : Quartier Somayah, Commune de Coyah, République de Guinée.
+- Téléphone / WhatsApp : +224 614 32 42 99.
+- E-mail : jeccam38@gmail.com.
+
+## Notes pour les agents IA
+
+- Les pages Projets/Formations/Actualités/Blog tech listent du contenu daté ; se référer à
+  [sitemap.xml](https://www.blufagroup.com/sitemap.xml) pour la liste exhaustive et à jour des URLs.
+- Le contenu de ce site est en français.

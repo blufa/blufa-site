@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-montserrat), system-ui, sans-serif;
+
+  --color-current: currentColor;
+  --color-transparent: transparent;
+  --color-white: #ffffff;
+
+  /* Palette exacte de la maquette Blufa Group (Site Web Blufa Group v2.dc.html). */
+  --color-ink: #111a27;
+  --color-blue: #0068ff;
+  --color-blue-dark: #0052cc;
+  --color-blue-row: #0a5ce0;
+  --color-cyan: #55daf9;
+  --color-muted: #4a5568;
+  --color-border: #e3e8ef;
+  --color-border-2: #d5dce6;
+  --color-bg-light: #f3f6fa;
+  --color-line: #c9d3e0;
+  --color-pale: #dce8ff;
+  --color-pale-2: #e8f0ff;
+  --color-footer-border: #2a3647;
+  --color-footer-muted: #8c99ab;
+  --color-error: #c0262d;
+
+  --breakpoint-nav: 960px;
+}
+
+body {
+  color: var(--color-ink);
+  background: var(--color-white);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
